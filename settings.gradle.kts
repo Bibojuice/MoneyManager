@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MoneyManagerv2"
+rootProject.name = "MoneyManager"
 include(":app")
  
