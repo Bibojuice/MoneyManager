@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">MoneyManagerv2</string>
+    <string name="balance_r0_00">Balance: R0.00</string>
+    <string name="description">Description</string>
+    <string name="amount">Amount</string>
+    <string name="need">Need</string>
+    <string name="want">Want</string>
+    <string name="add_transaction">Add Transaction</string>
 </resources>

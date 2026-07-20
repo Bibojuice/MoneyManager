@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
@@ -20,7 +19,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:text="Balance: R0.00"
+            android:text="@string/balance_r0_00"
             android:textSize="24sp"
             android:textStyle="bold" />
 
@@ -29,7 +28,8 @@
             android:id="@+id/etDescription"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:hint="Description"
+            android:autofillHints=""
+            android:hint="@string/description"
             android:inputType="textAutoComplete"/>
 
         <!-- Amount input -->
@@ -37,7 +37,8 @@
             android:id="@+id/etAmount"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:hint="Amount"
+            android:autofillHints=""
+            android:hint="@string/amount"
             android:inputType="numberDecimal" />
 
         <!-- Need vs Want selector -->
@@ -54,13 +55,13 @@
                 android:layout_width="84dp"
                 android:layout_height="wrap_content"
                 android:checked="true"
-                android:text="Need" />
+                android:text="@string/need" />
 
             <RadioButton
                 android:id="@+id/rbWant"
                 android:layout_width="84dp"
                 android:layout_height="wrap_content"
-                android:text="Want" />
+                android:text="@string/want" />
         </RadioGroup>
 
         <!-- Add button -->
@@ -68,7 +69,7 @@
             android:id="@+id/btnAdd"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Add Transaction" />
+            android:text="@string/add_transaction" />
 
         <!-- Transaction list -->
         <ListView
